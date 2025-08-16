@@ -1,6 +1,6 @@
-# 🛡️ Security Features
+# 🛡️ Security Features - v4.1.0 OSS Edition
 
-Comprehensive guide to Wag-Tail AI Gateway's enterprise-grade security features.
+Comprehensive guide to Wag-Tail AI Gateway v4.1.0 OSS Edition's enterprise-grade security features.
 
 ## 🔒 Security Pipeline Overview
 
@@ -495,4 +495,4 @@ python total_test_OSS.py
 
 ---
 
-**🛡️ Security Features complete! Your AI applications are now protected by enterprise-grade security.**
+**🛡️ Security Features complete! Your AI applications are now protected by Wag-Tail AI Gateway v4.1.0 OSS Edition's enterprise-grade security.**
