@@ -1,6 +1,6 @@
-# 🧩 Plugin Development
+# 🧩 Plugin Development - v4.1.0 OSS Edition
 
-Learn how to extend Wag-Tail AI Gateway with custom plugins using the StarToken plugin framework.
+Learn how to extend Wag-Tail AI Gateway v4.1.0 OSS Edition with custom plugins using the StarToken plugin framework.
 
 ## 🏗️ Plugin Architecture Overview
 
@@ -120,7 +120,7 @@ def create_plugin():
 ```yaml
 name: "your_custom_plugin"
 version: "1.0.0"
-description: "Your custom plugin for Wag-Tail AI Gateway"
+description: "Your custom plugin for Wag-Tail AI Gateway v4.1.0 OSS Edition"
 author: "Your Name"
 license: "Apache-2.0"
 
@@ -661,4 +661,4 @@ class PerformancePlugin:
 
 ---
 
-**🧩 Plugin Development complete! You're now ready to extend Wag-Tail AI Gateway with custom functionality.**
+**🧩 Plugin Development complete! You're now ready to extend Wag-Tail AI Gateway v4.1.0 OSS Edition with custom functionality.**
