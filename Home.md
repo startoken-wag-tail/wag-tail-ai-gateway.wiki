@@ -1,7 +1,8 @@
-# 🐦 Wag-Tail AI Gateway - Open Source Edition
+# 🐦 Wag-Tail AI Gateway - Open Source Edition v4.1.0
 
 **Production-ready AI Gateway with enterprise-grade security features - 100% Open Source**
 
+[![Version](https://img.shields.io/badge/version-4.1.0%20OSS-blue.svg)]()
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111.0-green.svg)](https://fastapi.tiangolo.com)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -65,12 +66,13 @@ curl -X POST http://localhost:8000/chat \
 
 ## 📊 Test Results
 
-**Latest Test Run**: 50/50 tests passing (100% success rate)
+**Latest Test Run (v4.1.0)**: 50/50 tests passing (100% success rate)
 - ✅ Core Functionality: 5/5
 - ✅ Security Features: 16/16  
 - ✅ LLM Integration: 9/9
 - ✅ Configuration: 7/7
 - ✅ Performance: 4/4
+- ✅ OSS Edition: Full compatibility
 
 ## 🚀 Why Choose Wag-Tail?
 
