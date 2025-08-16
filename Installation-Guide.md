@@ -1,6 +1,6 @@
-# 🔧 Installation Guide
+# 🔧 Installation Guide - v4.1.0 OSS Edition
 
-Get Wag-Tail AI Gateway running in 5 minutes with this comprehensive installation guide.
+Get Wag-Tail AI Gateway v4.1.0 OSS Edition running in 5 minutes with this comprehensive installation guide.
 
 ## 📋 Prerequisites
 
@@ -149,7 +149,7 @@ curl http://localhost:8000/health
 ```json
 {
   "status": "healthy",
-  "version": "1.0.0",
+  "version": "4.1.0",
   "edition": "oss",
   "llm_status": "available",
   "plugins_loaded": 3
@@ -246,4 +246,4 @@ pip install presidio-analyzer presidio-anonymizer
 
 ---
 
-**🎉 Congratulations! Wag-Tail AI Gateway is now installed and ready to secure your AI applications.**
+**🎉 Congratulations! Wag-Tail AI Gateway v4.1.0 OSS Edition is now installed and ready to secure your AI applications.**
