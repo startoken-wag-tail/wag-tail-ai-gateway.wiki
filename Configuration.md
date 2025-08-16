@@ -1,6 +1,6 @@
-# ⚙️ Configuration Guide
+# ⚙️ Configuration Guide - v4.1.0 OSS Edition
 
-Complete guide to configuring Wag-Tail AI Gateway for your specific needs.
+Complete guide to configuring Wag-Tail AI Gateway v4.1.0 OSS Edition for your specific needs.
 
 ## 📁 Configuration Files Overview
 
@@ -424,4 +424,4 @@ security:
 
 ---
 
-**⚙️ Configuration complete! Your Wag-Tail AI Gateway is now customized for your environment.**
+**⚙️ Configuration complete! Your Wag-Tail AI Gateway v4.1.0 OSS Edition is now customized for your environment.**
