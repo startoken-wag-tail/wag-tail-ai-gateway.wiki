@@ -1,6 +1,6 @@
-# ❓ FAQ & Troubleshooting
+# ❓ FAQ & Troubleshooting - v4.1.0 OSS Edition
 
-Comprehensive FAQ and troubleshooting guide for Wag-Tail AI Gateway.
+Comprehensive FAQ and troubleshooting guide for Wag-Tail AI Gateway v4.1.0 OSS Edition.
 
 ## 🔍 Quick Troubleshooting
 
@@ -13,7 +13,7 @@ curl http://localhost:8000/health
 # Expected healthy response
 {
   "status": "healthy",
-  "version": "1.0.0",
+  "version": "4.1.0",
   "edition": "oss",
   "llm_status": "available",
   "plugins_loaded": 3
@@ -782,4 +782,4 @@ grep -i "connection.*refused\|timeout\|network" logs/
 
 ---
 
-**❓ FAQ complete! Most issues should now be resolved. For additional help, visit [GitHub Discussions](../../discussions) or [report an issue](../../issues).**
+**❓ FAQ complete! Most issues for Wag-Tail AI Gateway v4.1.0 OSS Edition should now be resolved. For additional help, visit [GitHub Discussions](../../discussions) or [report an issue](../../issues).**
