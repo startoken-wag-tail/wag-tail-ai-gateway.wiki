@@ -1,6 +1,6 @@
-# 🚀 Deployment Guide
+# 🚀 Deployment Guide - v4.1.0 OSS Edition
 
-Complete guide for deploying Wag-Tail AI Gateway to production environments.
+Complete guide for deploying Wag-Tail AI Gateway v4.1.0 OSS Edition to production environments.
 
 ## 🏗️ Deployment Options
 
@@ -129,7 +129,7 @@ sudo nano /etc/systemd/system/wagtail.service
 **Service Configuration:**
 ```ini
 [Unit]
-Description=Wag-Tail AI Gateway
+Description=Wag-Tail AI Gateway v4.1.0 OSS Edition
 After=network.target
 
 [Service]
@@ -905,4 +905,4 @@ sudo systemctl restart wagtail
 
 ---
 
-**🚀 Deployment complete! Your Wag-Tail AI Gateway is now running in production with enterprise-grade security and reliability.**
+**🚀 Deployment complete! Your Wag-Tail AI Gateway v4.1.0 OSS Edition is now running in production with enterprise-grade security and reliability.**
