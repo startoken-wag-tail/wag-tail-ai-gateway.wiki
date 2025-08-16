@@ -1,6 +1,6 @@
-# 🔌 API Reference
+# 🔌 API Reference - v4.1.0 OSS Edition
 
-Complete API documentation for Wag-Tail AI Gateway OSS Edition.
+Complete API documentation for Wag-Tail AI Gateway v4.1.0 OSS Edition.
 
 ## 📡 Base URL
 
@@ -40,7 +40,7 @@ curl -X GET http://localhost:8000/health
 ```json
 {
   "status": "healthy",
-  "version": "1.0.0",
+  "version": "4.1.0",
   "edition": "oss",
   "uptime_seconds": 3600,
   "llm_status": "available",
@@ -461,4 +461,4 @@ X-RateLimit-Reset: 1640995200
 
 ---
 
-**🔌 API Reference complete! Start building with Wag-Tail AI Gateway's secure and powerful API.**
+**🔌 API Reference complete! Start building with Wag-Tail AI Gateway v4.1.0 OSS Edition's secure and powerful API.**
